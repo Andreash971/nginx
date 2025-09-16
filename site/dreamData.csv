@@ -1,0 +1,108 @@
+type,quality,mood,theme,dateFilled,name
+Pleasant,3,Sensitive,Intimate,Wednesday 28 Feb ,Emma
+Forgotten,3,Happy,Can't remember,Thursday 29 Feb ,Emma
+Reoccuring,1,Tired,Trapped,Thursday 29 Feb ,Vibeke
+Pleasant,3,Tired,visiting someone,Thursday 29 Feb ,Charlotte
+Pleasant,3,Neutral,Feeling confused and a little betrayed,Friday 1 Mar ,Charlotte
+Bizarre,2,Neutral,Gaming,Friday 1 Mar ,Vibeke
+Pleasant,3,Happy,Conflict,Saturday 2 Mar ,Charlotte
+Bizarre,3,Happy,Acting,Saturday 2 Mar ,Vibeke
+Pleasant,2,Happy,Giving birth,Saturday 2 Mar ,Emma
+Pleasant,3,Happy,Being chased,Sunday 3 Mar ,Charlotte
+Nightmare,2,Happy,"Being chased, Conflict",Sunday 3 Mar ,Emma
+Pleasant,2,Tired,No Data,Monday 4 Mar ,Charlotte
+Forgotten,3,Happy,No Data,Monday 4 Mar ,Vibeke
+Nightmare,2,Tired,"Conflict, Kaos",Monday 4 Mar ,Alexander
+Pleasant,2,Tired,"Running late, Rushing and traveling",Tuesday 5 Mar ,Charlotte
+Pleasant,2,Happy,Working,Tuesday 5 Mar ,Emma
+Bizarre,3,Happy,Conflict,Tuesday 5 Mar ,Alexander
+Forgotten,2,Neutral,No Data,Tuesday 5 Mar ,Andreas
+Pleasant,2,Tired,Insects,Wednesday 6 Mar ,Charlotte
+Pleasant,2,Sensitive,Working,Wednesday 6 Mar ,Emma
+Neutral,3,Happy,Getting cancelled,Wednesday 6 Mar ,Vibeke
+Bizarre,2,Neutral,Weird,Wednesday 6 Mar ,Alexander
+Forgotten,2,Neutral,No Data,Wednesday 6 Mar ,Andreas
+Nightmare,2,Happy,Being chased,Thursday 7 Mar ,Emma
+Pleasant,2,Happy,"Crashing, losing control of vechicle",Thursday 7 Mar ,Charlotte
+Forgotten,2,Tense,No Data,Thursday 7 Mar ,Vibeke
+Forgotten,2,Neutral,No Data,Thursday 7 Mar ,Andreas
+Bizarre,2,Neutral,"Fighting, feeling left out, runining my stuff",Thursday 7 Mar,Charlotte
+Pleasant,2,Neutral,Skratching a car,Friday 8 Mar ,Charlotte
+Neutral,3,Happy,Competition,Friday 8 Mar ,Vibeke
+Pleasant,2,Tense,No Data,Friday 8 Mar ,Emma
+Pleasant,2,Neutral,Relationship,Friday 8 Mar ,Andreas
+Forgotten,2,Neutral,No Data,Saturday 9 Mar ,Andreas
+Pleasant,2,Happy,No Data,Sunday 10 Mar ,Emma
+Pleasant,3,Happy,Difficulty to go to the bathroom. Something was always in the way even though I was just gonna change clothes in there. ,Sunday 10 Mar ,Charlotte
+Forgotten,1,Neutral,No Data,Sunday 10 Mar ,Andreas
+Pleasant,2,Neutral,Difficult going to the bathroom,Monday 11 Mar ,Charlotte
+Pleasant,2,Happy,No Data,Monday 11 Mar ,Emma
+Forgotten,3,Happy,No Data,Tuesday 12 Mar ,Vibeke
+Pleasant,3,Happy,No Data,Tuesday 12 Mar ,Emma
+Forgotten,3,Neutral,No Data,Tuesday 12 Mar ,Andreas
+Forgotten,3,Neutral,No Data,Wednesday 13 Mar ,Vibeke
+Pleasant,3,Neutral,Being chased,Wednesday 13 Mar ,Charlotte
+Pleasant,2,Happy,No Data,Wednesday 13 Mar ,Emma
+Forgotten,3,Neutral,No Data,Wednesday 13 Mar ,Andreas
+Bizarre,3,Happy,"Worms in food. Demonic posession, Falling though Ice",Wednesday 13 Mar ,Alexander
+Pleasant,3,Happy,Traveling,Thursday 14 Mar ,Charlotte
+Bizarre,2,Tense,Stalking,Thursday 14 Mar ,Vibeke
+Neutral,2,Sensitive,Getting chased,Thursday 14 Mar ,Emma
+Neutral,3,Neutral,No Data,Thursday 14 Mar ,Andreas
+Pleasant,3,Sensitive,Being chased,Friday 15 Mar ,Charlotte
+Neutral,2,Happy,Couldn’t afford something,Friday 15 Mar ,Vibeke
+Forgotten,3,Neutral,No Data,Saturday 16 Mar ,Vibeke
+Pleasant,3,Sensitive,Being missed ,Saturday 16 Mar ,Charlotte
+Neutral,2,Neutral,No Data,Saturday 16 Mar ,Andreas
+Pleasant,2,Sensitive,No Data,Sunday 17 Mar ,Charlotte
+Neutral,3,Happy,No Data,Sunday 17 Mar ,Vibeke
+Bizarre,3,Neutral,No Data,Sunday 17 Mar ,Alexander
+Pleasant,3,Happy,Intimate,Monday 18 Mar ,Emma
+Forgotten,1,Tense,No Data,Monday 18 Mar ,Andreas
+Bizarre,3,Neutral,Being chased,Monday 18 Mar ,Alexander
+Neutral,3,Neutral,Getting picked on. No control of the speed of my walking so I crashed lightly into the wall,Tuesday 19 Mar ,Charlotte
+Nightmare,1,Sensitive,Murder,Tuesday 19 Mar ,Vibeke
+Forgotten,3,Sensitive,No Data,Tuesday 19 Mar ,Emma
+Pleasant,2,Tired,No Data,Tuesday 19 Mar ,Alexander
+Pleasant,3,Happy,No Data,Wednesday 20 Mar ,Emma
+Neutral,3,Sensitive,Taking an academic test,Wednesday 20 Mar ,Charlotte
+Neutral,1,Happy,Travel,Wednesday 20 Mar ,Vibeke
+Pleasant,2,Neutral,Uncontrolled driving,Thursday 21 Mar ,Charlotte
+Pleasant,3,Happy,No Data,Thursday 21 Mar ,Emma
+Reoccuring,2,Neutral,"Shooting, robbbery, had to escape",Friday 22 Mar ,Charlotte
+Reoccuring,2,Neutral,On a cabin trip with a lot of people in the US,Friday 22 Mar ,Vibeke
+Pleasant,3,Happy,No Data,Saturday 23 Mar ,Emma
+Bizarre,3,Neutral,"Party/Gathering, Surrealistic",Saturday 23 Mar ,Alexander
+Neutral,2,Neutral,No Data,Sunday 24 Mar ,Alexander
+Forgotten,3,Neutral,No Data,Monday 25 Mar ,Charlotte
+Pleasant,3,Neutral,Bathroom was occupied,Tuesday 26 Mar ,Charlotte
+Neutral,3,Neutral,Working,Tuesday 26 Mar ,Andreas
+Pleasant,3,Neutral,Getting yelled at,Wednesday 27 Mar ,Charlotte
+Pleasant,3,Happy,No Data,Wednesday 27 Mar ,Emma
+Pleasant,3,Neutral,No Data,Wednesday 27 Mar ,Andreas
+Pleasant,3,Neutral,Woke up at an unknown place,Thursday 28 Mar ,Charlotte
+Bizarre,2,Happy,Getting chased,Thursday 28 Mar ,Emma
+Forgotten,3,Tense,No Data,Thursday 28 Mar ,Andreas
+Reoccuring,1,Neutral,Cabin trip,Friday 29 Mar ,Vibeke
+Pleasant,2,Neutral,Difficulty to go to the toilet and confronted by the police,Saturday 30 Mar ,Charlotte
+Pleasant,3,Neutral,Body swap,Saturday 30 Mar ,Andreas
+Pleasant,3,Happy,Shopping,Saturday 30 Mar ,Emma
+Forgotten,1,Happy,No Data,Sunday 31 Mar ,Emma
+Neutral,2,Happy,Lost an item,Sunday 31 Mar ,Vibeke
+Neutral,2,Happy,Normal day,Monday 1 Apr ,Vibeke
+Neutral,2,Neutral,Celebrity,Tuesday 2 Apr ,Vibeke
+Neutral,2,Happy,No Data,Wednesday 3 Apr ,Emma
+Bizarre,2,Neutral,Death and deceit,Wednesday 3 Apr ,Alexander
+Forgotten,3,Happy,No Data,Wednesday 3 Apr ,Vibeke
+Pleasant,3,Neutral,No Data,Friday 5 Apr,Charlotte
+Pleasant,3,Happy,No Data,Friday 5 Apr,Emma
+Forgotten,3,Happy,No Data,Friday 5 Apr,Vibeke
+Nightmare,1,Tense,"Trapped, Chased, Psychological trauma",Friday 5 Apr,Alexander
+Pleasant,3,Happy,No Data,Saturday 6 Apr,Emma
+Pleasant,3,Happy,No Data,Sunday 7 Apr,Emma
+Pleasant,3,Happy,No Data,Monday 8 Apr,Emma
+Pleasant,3,Neutral,"Action, Shooting, bomb",Tuesday 9 Apr,Charlotte
+Neutral,2,Sensitive,"Someone falling, getting yelled at",Wednesday 10 Apr,Charlotte
+Neutral,1,Happy,No Data,Friday 12 Apr,Emma
+Pleasant,3,Happy,No Data,Monday 15 Apr,Emma
+Bizarre,3,Neutral,Lots of weird stuff,Thursday 25 Apr,Alexander

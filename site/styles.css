@@ -1,40 +1,315 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
+@font-face {
+    font-family: 'HeadingFont';
+    src: url('assets/Boiling-BlackDemo.ttf');
+  }
+
+@font-face {
+    font-family: 'paragraphFont';
+    src: url('https://fonts.googleapis.com/css2?family=Radio+Canada+Big:ital,wght@0,400..700;1,400..700&display=swap');
+}
+
+/* Animations */
+@keyframes up-down {
+    0%   {top:0px;}
+    25%  {top:10px;}
+    50%  {top:0px;}
+    75%  {top:10px;}
+    100% {top:0px;}
+}
+
+@keyframes  up-down-2 {
+    0%   { transform: translateY(0px); }
+    25%  { transform: translateY(1px); }
+    50%  { transform: translateY(0px); }
+    75%  { transform: translateY(1px); }
+    100% { transform: translateY(0px); }
+}
+
+/* General styling */
 body {
-  margin: 0;
-  padding: 2rem;
-  background-color: hsl(250, 24%, 9%);
-  color: hsl(0, 0%, 100%);
-  font-family: -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui,
-    helvetica neue, helvetica, Ubuntu, roboto, noto, arial, sans-serif;
+    font-family: "paragraphFont", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin-bottom: 20px; /* Fixes weird bug where black bar appears at bottom of page */
+    background: rgb(0,0,40);
+    background: linear-gradient(170deg, rgba(0,0,40,1) 0%, rgba(20,33,73,1) 50%, rgba(25,40,80,1) 90%, rgba(40,0,200,1) 100%);
 }
 
-main {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-}
-
+/* Text styling */
 h1 {
-  font-size: 48px;
-  margin: 1rem 0;
-}
+    text-align: center;
+    font-family: 'HeadingFont', sans-serif;
+    font-size: 60px;
+    color: white;
+    margin-top: 40px;
+    margin-bottom: 40px;
 
-.logo {
-  width: 8rem;
-  height: 8rem;
-  margin-bottom: 2rem;
+    position: relative;
+    animation-name: up-down;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
 }
 
 p {
-  line-height: 1.6;
+    color:white;
+    position:relative;
+    top: 100px;
+    left: 0px;
+    width: 500px;
+    padding-top: 20px;
+    height:150px;
+    border-bottom-style: solid;
+    border-top-style: solid;
+    border-width: 1px;
+    border-color:white;
 }
 
-a {
-  color: hsl(270, 70%, 65%);
-  text-decoration: none;
+.cloud-text {
+    fill: rgb(255, 255, 255);
+    font-family: "DM Serif Display", serif;
+    font-size: 4px;
+    font-weight: lighter;
+    text-anchor: middle;
+
+    animation-name: up-down-2;
 }
 
-a:hover {
-  text-decoration: underline;
+/* Legend specific styling */
+#legend {
+    position: relative;
+    top: 10;
+  }
+  
+  #par1 {
+    position: absolute;
+    margin-top: 100px;
+    top: 175px;
+    left: 150px;
+  }
+
+/* Styling for all the groups */
+g{
+    font-size: 18px;
+    font-family: "DM Serif Display", serif;
+}
+
+/* Cloud & Bubble colors */
+.bubble.Nightmare, .legendItemType.Nightmare {
+    fill: #ca7474;
+}
+
+.bubble.Bizarre, .legendItemType.Bizarre {
+    fill: #c6c89c;
+}
+
+.bubble.Pleasant, .legendItemType.Pleasant {
+    fill: #efd4a3;
+}
+
+.bubble.Neutral, .legendItemType.Neutral {
+    fill: #b6f0ef;
+}
+
+.cloud.Forgotten, .bubble.Forgotten, .legendItemType.Forgotten {
+    fill: #a79ab7;
+}
+
+.bubble.Reoccuring, .legendItemType.Reoccuring{
+    fill: #83a4ac;
+}
+
+/* Cloud styling */
+.cloud.Nightmare {
+    fill-opacity: 0.3;
+    fill: #ca7474;
+    stroke: #ca7474;
+    stroke-width: 1px;
+}
+.cloud.Bizarre {
+    fill-opacity: 0.3;
+    fill: #c6c89c;
+    stroke: #c6c89c;
+    stroke-width: 1px;
+}
+.cloud.Pleasant {
+    fill-opacity: 0.4;
+    fill: #efd4a3;
+    stroke: #efd4a3;
+    stroke-width: 1px; 
+}
+.cloud.Neutral {
+    fill-opacity: 0.3;
+    fill: #b6f0ef;
+    stroke: #b6f0ef;
+    stroke-width: 1px; 
+}
+.cloud.Forgotten {
+    fill-opacity: 0.3;
+    fill: #a79ab7;
+    stroke: #a79ab7;
+    stroke-width: 1px; 
+}
+.cloud.Reoccuring {
+    fill-opacity: 0.3;
+    fill: #83a4ac;
+    stroke: #83a4ac;
+    stroke-width: 1px; 
+}
+
+/* cloud interactions */
+.cloud {
+    opacity: 0.90;
+    transition: opacity 0.3s; 
+
+    animation-name: up-down-2;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+
+}
+
+.cloud, .cloud-text{
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+
+.cloud:hover{
+    opacity: 1;
+    filter: hue-rotate(10deg);
+    filter: drop-shadow(0 0 1.5px white); 
+}
+
+/* Glow styling */
+.glow {
+    filter: drop-shadow(0 0 8px white); 
+    transition: opacity 0.3s;
+}
+
+.glowCloud {
+    filter: drop-shadow(0 0 1.5px white); 
+    opacity: 1;
+    transition: opacity 0.3s;
+}
+  
+  .glowLine {
+    filter: drop-shadow(0 0 3px white); 
+    stroke: white; /* Change color for glow effect */
+    stroke-width: 3; /* Increase stroke width for glow effect */
+  }
+  
+
+/* Button Styling */
+  .button-container {
+    width: 200px;
+    display: flex;
+    align-items: center; /* Aligns the buttons vertically */
+    flex-direction: column; /* Keeps the buttons in a horizontal row */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    left: 0px;
+    position: absolute;
+}
+
+/* Button placement for smaller size screens */
+.button-container {
+    top: 900px; /* default position for smaller screens, or if it does not match the query below */
+}
+
+/* Button placement for bigger size screens  */
+@media only screen and (min-height: 900px) {
+    .button-container {
+        top: 968px;
+    }
+}
+
+/* Button styling */
+.button-container button {
+    padding: 12px 30px;
+    margin: 0, 10px, 0, 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    border: 0;
+    background-color: rgb(39,57,110);
+    box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-size: 15px;
+    transition: all 0.5s ease;
+    margin: 15px; 
+    color: white;
+
+
+}
+
+.button-container button:hover {
+    letter-spacing: 2px;
+    background-color: white;
+    color: black;
+    box-shadow: rgb(255, 255, 255) 0px 7px 29px 0px;
+}
+
+.button-container button:active {
+    letter-spacing: 2px;
+    background-color: white;
+    color: black;
+    box-shadow: rgb(255, 255, 255) 0px 0px 0px 0px;
+    transform: translateY(10px);
+    transition: 100ms;
+}
+
+.button-container .selected-button {
+    background-color: white; 
+    color: black;
+    box-shadow: rgb(255, 255, 255) 0px 0px 15px 0px; /* Enhanced shadow for visibility */
+    letter-spacing: 2px; /* Increase letter spacing */
+}
+
+/* Position and styling for D3 charts */
+/* Main chart positioning */
+#chart{
+    position:relative;
+    float: left;
+}
+
+/* Secondary charts positioning */
+#chart-container {
+    display: flex;
+    width: 100%;
+}
+#chart-container > div {
+    display: flex; 
+    justify-content: center; /* Centers content horizontally */
+    align-items: center; /* Centers content vertically */
+}
+
+#statsChart, #bubbleChart {
+    width: 50%;
+}
+
+/* Styling for stats box */
+#statsSVG {
+    background-color: rgba(255, 255, 255, 0.75);
+    opacity: 0.9;
+    border-radius: 25px;
+}
+
+/* Title text for stats box */
+#statsTitle {
+    text-anchor: middle;
+    font-family: 'DM Serif Display', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Stats box text styling */
+.statsText {
+    text-anchor: middle;
+    font-size: 16px;
+    fill: #333;
 }

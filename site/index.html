@@ -1,37 +1,61 @@
 <!DOCTYPE html>
+<html>
+<head>
+    <title>Sleep Quality Chart</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="styles.css">
+    <style> 
+        #barchart { float: left; }
+        
+        #legend svg {height: 300px; }    
+    </style>
 
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>NGINX on Railway</title>
-    <meta name="description" content="Choo Choo!" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
 
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
 
-    <link rel="stylesheet" href="/styles.css?v=1.0" />
-  </head>
+    
+<h1>Dream Journal</h1>
+    <p id="par1" class="show">
+        <span>This visualization explores the dream data that five students have logged in a dream journal, throughout the course of one month. 
+            It aims to showcase each individual's personal data, but also the mutual connections with the other students. 
+            <br></br>
+            With information about dream type, dream quality, theme and descriptions, the visualization gives an insight in sleep behavior and patterns.
+            <br></br>
+        </span>
+    </p>
 
-  <body>
-    <main>
-      <img
-        src="https://railway.app/brand/logo-light.svg"
-        alt="Railway logo"
-        class="logo"
-      />
+    <div id="legendQuality"></div>
+    <div id="legendType"></div>
 
-      <h1>NGINX on Railway</h1>
+        <div id="chart"></div>
 
-      <p>
-        Choo Choo! This is an example of an NGINX static site running on
-        Railway.
-        <a
-          href="https://github.com/railwayapp/starters/tree/master/examples/nginx"
-          >View source</a
-        >.
-      </p>
-    </main>
+    <div class="button-container">
+        <button id="btnAlexander">Alexander</button>
+        <button id="btnAndreas">Andreas</button>
+        <button id="btnCharlotte">Charlotte</button>
+        <button id="btnEmma">Emma</button>
+        <button id="btnVibeke">Vibeke</button>
+    </div>
 
-    <script src="/script.js"></script>
-  </body>
+    <div id="chart-container">
+        <div id="statsChart"></div>
+        <div id="bubbleChart"></div>
+    </div>
+
+    <script src="scriptLegend.js"></script>
+    <script src="scriptMain.js"></script>
+    <script src="scriptStats.js"></script>
+    <script src="scriptButtons.js"></script>
+    <script src="scriptTooltip.js"></script>
+</body>
 </html>
